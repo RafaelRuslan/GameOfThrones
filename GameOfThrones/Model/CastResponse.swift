@@ -10,6 +10,7 @@ import Foundation
 struct CastResponse: Codable {
     let person: Person
     let character: CharacterInfo
+    let smth: Int = 10
 }
 
 struct Person: Codable {
