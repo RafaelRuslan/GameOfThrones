@@ -12,7 +12,7 @@ import SwiftData
 struct GameOfThronesApp: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
-            Item.self,
+            CharacterModel.self,
         ])
         let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
 
@@ -25,7 +25,7 @@ struct GameOfThronesApp: App {
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            CharacterListView()
         }
         .modelContainer(sharedModelContainer)
     }

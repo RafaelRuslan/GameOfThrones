@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		538976322E364828001A2760 /* AlamofireImage in Frameworks */ = {isa = PBXBuildFile; productRef = 538976312E364828001A2760 /* AlamofireImage */; };
+		5389764E2E364AF8001A2760 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 5389764D2E364AF8001A2760 /* Kingfisher */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		538976072E364363001A2760 /* GameOfThrones.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GameOfThrones.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +28,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5389764E2E364AF8001A2760 /* Kingfisher in Frameworks */,
+				538976322E364828001A2760 /* AlamofireImage in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +72,8 @@
 			);
 			name = GameOfThrones;
 			packageProductDependencies = (
+				538976312E364828001A2760 /* AlamofireImage */,
+				5389764D2E364AF8001A2760 /* Kingfisher */,
 			);
 			productName = GameOfThrones;
 			productReference = 538976072E364363001A2760 /* GameOfThrones.app */;
@@ -77,6 +86,9 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
+				KnownAssetTags = (
+					New,
+				);
 				LastSwiftUpdateCheck = 1630;
 				LastUpgradeCheck = 1630;
 				TargetAttributes = {
@@ -94,6 +106,10 @@
 			);
 			mainGroup = 538975FE2E364363001A2760;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				538976302E364828001A2760 /* XCRemoteSwiftPackageReference "AlamofireImage" */,
+				5389764C2E364AF8001A2760 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 538976082E364363001A2760 /* Products */;
 			projectDirPath = "";
@@ -324,6 +340,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		538976302E364828001A2760 /* XCRemoteSwiftPackageReference "AlamofireImage" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/AlamofireImage.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.3.0;
+			};
+		};
+		5389764C2E364AF8001A2760 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.5.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		538976312E364828001A2760 /* AlamofireImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 538976302E364828001A2760 /* XCRemoteSwiftPackageReference "AlamofireImage" */;
+			productName = AlamofireImage;
+		};
+		5389764D2E364AF8001A2760 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5389764C2E364AF8001A2760 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 538975FF2E364363001A2760 /* Project object */;
 }
